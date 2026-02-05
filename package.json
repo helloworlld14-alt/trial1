@@ -1,8 +1,8 @@
 {
   "type": "module",
-  "name": "eagle-ai",
+  "name": "only-2hrs-gpt5",
   "version": "1.0.0",
-  "description": "EagleAI 🦅 - Chat + Image AI Engine",
+  "description": "EagleAI 🦅 - ChatGPT-like AI with chat + image generation",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
