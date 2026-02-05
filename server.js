@@ -9,7 +9,7 @@ import cors from "cors";
 import dotenv from "dotenv";
 import path from "path";
 import rateLimit from "express-rate-limit";
-import OpenAI from "openai";cd
+import OpenAI from "openai";
 import multer from "multer";
 import fs from "fs";
 import pdfParse from "pdf-parse";
